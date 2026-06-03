@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.pyc
+processing_log.txt
+
+*.pdf
+Raw-files/
+Input/
+Output_FA/
+Output_ALPHA/
+Unmatched/
+data_report_*.csv
